@@ -1,0 +1,228 @@
+:root {
+  --coffee-dark: #2b1d18;
+  --coffee: #5a3b2e;
+  --coffee-light: #c7b2a3;
+  --cream: #f7f3ef;
+  --accent: #4caf50;
+  --danger: #ff5252;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #5a3b2e, #2b1d18);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   Container
+========================= */
+.container {
+  width: 100%;
+  max-width: 900px; /* AUMENTADO */
+  padding: 32px;
+  margin: 24px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -------------------------
+    Footer
+------------------------- */
+.footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  font-size: 13px;
+  color: #d0c4bc;
+}
+
+.footer p {
+  margin: 6px 0;
+}
+
+/* =========================
+   Titles
+========================= */
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.description {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e0d6cf;
+  margin-bottom: 24px;
+}
+
+/* =========================
+   Wallet
+========================= */
+.wallet {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 13px;
+  word-break: break-all;
+}
+
+/* =========================
+   Buttons
+========================= */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, var(--accent), #2e7d32);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 10px 30px rgba(76, 175, 80, 0.4);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================
+   Form
+========================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+input:focus,
+textarea:focus {
+  transform: scale(1.01);
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.5);
+}
+
+textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* =========================
+   Divider
+========================= */
+hr {
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 24px 0;
+}
+
+/* =========================
+   Cards
+========================= */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card strong {
+  font-size: 16px;
+}
+
+.card p {
+  margin: 6px 0;
+}
+
+.amount {
+  margin-top: 8px;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 480px) {
+  .container {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+    padding: 20px;
+  }
+}
